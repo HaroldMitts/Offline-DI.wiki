@@ -4,7 +4,10 @@
 The basis for this driver injection solution is the DISM tool. DISM is part of Windows PE and included in the Windows ADK. The Windows ADK is not required however, since DISM is built into every version of Windows 10. 
 
 
-The process flow for offline driver injection is included in 2 steps, a **Preproduction **phase (where machine info is discovered and drivers are staged to a folder) and a **Production **phase (where staged drivers are injected into a device installation, during Windows PE) as follows;
+The process flow for offline driver injection is included in 2 steps;
+
+> 1.  Preproduction phase: where machine info is discovered and drivers are staged to a folder
+> 2.  Production phase: where staged drivers are injected into a device installation, during Windows PE, as follows;
 
 
 ### Preproduction phase
@@ -15,7 +18,8 @@ The process flow for offline driver injection is included in 2 steps, a **Prepro
 3. Obtain the device drivers which match the device and copy them to the folder amd64 folder (for 64-bit) or x86 (for 32-bit). These drivers must be in INF format. Executable device drivers will not be injected and are unsupported by DISM.
 
 ### Production use
-1. Deploy Windows to a device, using Windows PE or a script run during Windows PE. (Microsoft maintains a great script called **walkthough-deploy.bat** and it can be run during Windows PE to deploy Windows to devices, including BIOS and EUFI methods and hard disk recovery. You can download it in the USB-B sample here: https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-deployment-sample-scripts-sxs - the walkthrough-deploy.bat and its associated files are located in the Deployment subfolder of the download).
+1. Deploy Windows to a device, using Windows PE or a script run during Windows PE.
+> Microsoft maintains a great script called **walkthough-deploy.bat** and it can be run during Windows PE to deploy Windows to devices, including BIOS and EUFI methods and hard disk recovery. You can download it in the USB-B sample here: https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-deployment-sample-scripts-sxs - the walkthrough-deploy.bat and its associated files are located in the Deployment subfolder of the download).
 
 2. With the device still booted to Windows PE, and after Windows has been applied to the disk, the drive letters should have temporary letters assigned to them. 
 
