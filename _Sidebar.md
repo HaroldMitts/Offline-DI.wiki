@@ -6,6 +6,6 @@
 
 [Windows Insider Preview download](https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewadvanced)
 
-[Windows 10, version 1809 Update History](https://support.microsoft.com/en-us/help/4464619)
+[Windows 10 Update History](https://support.microsoft.com/en-us/help/4464619)
 
 [Redstone 5 Sample Scripts](https://github.com/HaroldMitts/Build-RS5)
