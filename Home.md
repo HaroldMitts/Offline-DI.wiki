@@ -11,7 +11,7 @@ The process flow for offline driver injection is included in 2 steps;
 
 
 ### Preproduction phase
-1. Determine the firmware (BIOS or UEFI) values set in the device for manufacturer, model, and the value in the OS for processor architecture. Use the BIOS-Values.cmd script to determine these values, while the PC is booted to Windows. You can also run this script under Windows PE, but the Windows PE will require optional components for WMI (See MSDN for details on adding optional components to Windows PE).
+1. Determine the firmware (BIOS or UEFI) values set in the device for manufacturer, model, and the value in the OS for processor architecture. Use the BIOS-Values.cmd script to determine these values, while the PC is booted to Windows. You can also run this script under Windows PE, but the Windows PE will require optional components for WMI (See MSDN for details on adding optional components to Windows PE at this link [WinPE Optional Component Step-by-step](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-add-packages--optional-components-reference)).
 
 2. Create a folder named after the values found in step 1. The drivers must be saved to this location, in **INF format**.
 
